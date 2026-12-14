@@ -1,0 +1,18 @@
+{
+  "site_url": "https://www.saucedemo.com",
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "wrong_password": "Karachi",
+  "error_text": "Epic sadface: Username and password do not match any user in this service",
+  "products_title": "Products",
+  "order_done_text": "Thank you for your order!",
+  "first_name": "Morris",
+  "last_name": "Dan",
+  "zip": "AX-8965",
+  "card": "SauceCard #31337",
+  "products": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light",
+    "Sauce Labs Bolt T-Shirt"
+  ]
+}
